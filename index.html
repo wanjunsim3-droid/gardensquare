@@ -192,6 +192,23 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+<style id="garden-saanjh">
+.gs-hero {--gs-cream:#fffaf0;--gs-accent:#f0d6a2;--gs-ink:#102824;position:relative;isolation:isolate;overflow:hidden;display:grid;min-height:clamp(690px,100svh,960px);background:#102823;color:var(--gs-cream)}
+.gs-visual,.gs-wash {position:absolute;inset:0;pointer-events:none}.gs-visual{overflow:hidden;container-type:size;background:#526b73}.gs-stage {position:absolute;top:50%;left:50%;width:max(100%,175.5cqh);aspect-ratio:900/513;container-type:inline-size;translate:-50% -50%;transform:translate(var(--x,0px),var(--y,0px)) scale(1.025);transition:transform .5s cubic-bezier(.2,.75,.3,1)}
+.gs-photos,.gs-photo {position:absolute;inset:0;width:100%;height:100%}.gs-photo{max-width:none;object-fit:cover;filter:saturate(.76) sepia(.14);opacity:0;transition:opacity .45s ease}.gs-photo.is-active,.gs-building{opacity:1}.gs-building{clip-path:polygon(10.4% 74%,10.4% 50.4%,17.7% 40.7%,30% 47.1%,30% 52.8%,76% 5.5%,81.9% 31%,81.9% 48.1%,89.8% 44.5%,90% 86.5%,10.4% 90%);object-fit:fill}
+.gs-word {position:absolute;left:12%;top:5.4%;width:73%;padding-left:.085em;text-align:center;white-space:nowrap;font:400 17.5cqw/.92 Georgia,'Times New Roman',serif;letter-spacing:.085em;color:#fff2d9;opacity:.91;overflow:hidden;text-shadow:0 2px 22px #10282326;transition:opacity .3s ease}
+.gs-word span{display:inline-block;animation:gs-rise 1.18s cubic-bezier(.19,.78,.26,1) backwards;animation-delay:calc(.13s + .085s * var(--i))}.gs-hero[data-photo]:not([data-photo="0"]) :is(.gs-word,.gs-building){opacity:0}
+.gs-wash {background:linear-gradient(180deg,#0b211fba 0%,#0f25281f 19%,transparent 40%,#0c211fa8 67%,#0f2722 100%),linear-gradient(90deg,#0b241fc2 0%,#0b241f57 35%,transparent 74%)}
+.gs-layout{width:min(100%,1550px);margin:0 auto;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding:145px clamp(22px,6.2vw,108px) 25px;box-sizing:border-box}.gs-intro{width:min(100%,760px);padding-bottom:clamp(28px,5.7vh,66px);animation:gs-copy .85s .35s cubic-bezier(.2,.8,.2,1) backwards}
+.gs-eyebrow{margin:0 0 15px;display:flex;align-items:center;gap:10px;color:var(--gs-accent);font-size:12px;font-weight:750;line-height:1.3;letter-spacing:.24em}.gs-eyebrow span{width:25px;height:1px;background:currentColor}
+.gs-hero #garden-title {margin:0;color:inherit;font-size:clamp(48px,5.35vw,85px);line-height:1.04;letter-spacing:-.064em;font-weight:780;word-break:keep-all;text-shadow:0 4px 25px #10272159}.gs-desc{color:#fffaf0;margin:17px 0 0;font-size:clamp(15px,1.38vw,20px);line-height:1.55;word-break:keep-all}
+.gs-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.gs-hero .gs-actions a{display:inline-flex;align-items:center;justify-content:space-between;gap:19px;min-height:47px;padding:0 17px;border:1px solid transparent;border-radius:999px;box-sizing:border-box;text-decoration:none;font-size:14px;font-weight:740;white-space:nowrap;transition:background-color .2s}.gs-hero .gs-primary{background:#f1dbaf;color:#172821}.gs-hero .gs-primary:hover{background:#fff3da}.gs-hero .gs-secondary{background:#112b2487;border-color:#eadab17a;color:#fffaf0}.gs-hero .gs-secondary:hover{background:#1b3a2f}
+.gs-rail{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:14px 0 0;border-top:1px solid #f6e9c84a;background:transparent;min-width:0;color:#fffaee}.gs-controls{display:flex;flex-wrap:wrap;gap:5px 7px}.gs-controls button{border:1px solid transparent;background:transparent;color:#f8f3e5;min-height:35px;border-radius:999px;padding:4px 9px;font:600 12px/1.3 Arial,sans-serif;cursor:pointer;white-space:nowrap}.gs-controls button span{color:#ead19e;margin-right:3px;font-size:10px}.gs-controls button[aria-pressed="true"]{background:#fff5d11c;border-color:#f7e5ba66}.gs-rail .gs-loi{margin-right:98px;color:#f6ead5;text-decoration:none;font-size:13px;white-space:nowrap}.gs-loi span{color:#f0d6a2;margin-left:6px}.gs-hero :is(a,button):focus-visible{outline:2px solid #fff3d9;outline-offset:4px}
+@keyframes gs-rise {from{transform:translateY(106%);opacity:0}to{transform:none;opacity:1}}@keyframes gs-copy {from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:720px){.gs-hero{min-height:max(735px,100svh)}.gs-visual{inset:0 0 auto;height:59%}.gs-stage{width:max(100%,165cqh);top:52%;left:43%}.gs-word{top:9%;font-size:min(18cqw,28vw);left:12%;width:77%}.gs-wash{background:linear-gradient(180deg,#142923ac 0%,transparent 17%,transparent 27%,#102823bd 48%,#102823 60%)}.gs-layout{padding-top:max(315px,39svh);padding-bottom:67px}.gs-intro{padding-bottom:25px}.gs-hero #garden-title{font-size:clamp(43px,11vw,59px)}.gs-desc{max-width:31ch;font-size:14px;margin-top:12px}.gs-actions{margin-top:19px}.gs-hero .gs-actions a{padding:0 12px;min-height:44px;gap:11px;font-size:13px}.gs-rail{flex-direction:column;align-items:flex-start;gap:9px;padding-top:10px}.gs-rail .gs-loi{margin-right:0}.gs-controls{gap:1px 3px}.gs-controls button{padding:4px 6px;min-height:32px;font-size:11px}.gs-controls button span{display:none}}
+@media(prefers-reduced-motion:reduce){.gs-hero *, .gs-hero *::before{animation:none!important;transition:none!important}.gs-stage{transform:scale(1.025)}}
+.navbar:not(.scrolled) .logo .highlight{color:#f3dcae}.navbar:not(.scrolled) #themeToggle{color:#fff4d8!important;border-color:#ffffff70!important}.gs-hero .gs-actions a.gs-secondary{border-color:#eadab188}.gs-hero .gs-actions a.gs-secondary:hover{border-color:#eadab1}.gs-hero .gs-rail{color:#fffaf0}@media(max-width:720px){.gs-layout{padding-bottom:87px}}
+</style>
 </head>
 <body>
     <!-- SEO 최적화를 위한 구조적 시맨틱 텍스트 (검색엔진 로봇 & AI 상위노출) -->
@@ -239,58 +256,34 @@
         </div>
     </header>
 
-    <section class="hero">
-        <div class="hero-bg-slider">
-            <div class="hero-bg-slide active" style="background-image: url('hero_bg.jpg');"></div>
-            <div class="hero-bg-slide" style="background-image: url('hero_bg_2.jpg');"></div>
-            <div class="hero-bg-slide" style="background-image: url('hero_bg_3.jpg');"></div>
-            <div class="hero-bg-slide" style="background-image: url('hero_bg_4.jpg');"></div>
-        </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content container">
-            <div class="celebration-banner">
-                <span class="icon">🏢</span>
-                <div class="banner-text">
-                    <strong>마곡 500평 이상 대형 사옥·R&D센터 임대 가능!</strong>
-                    <span>프리미엄 지식산업센터 단독 사옥 이전 집중 상담 중</span>
-                </div>
-                <span class="icon">✨</span>
-            </div>
-            <h1 class="hero-title">엘리프 마곡 가든스퀘어<br>프리미엄 비즈니스 스페이스</h1>
-            <p class="hero-subtitle">완벽한 인프라와 미래가치를 품은 마곡의 새로운 중심</p>
-            <div class="hero-slide-indicators">
-                <button class="hero-indicator active" data-slide="0" aria-label="주간 전경 사진"></button>
-                <button class="hero-indicator" data-slide="1" aria-label="야간 중정 가든 사진"></button>
-                <button class="hero-indicator" data-slide="2" aria-label="중정 선큰 가든 사진"></button>
-                <button class="hero-indicator" data-slide="3" aria-label="스카이브릿지 앙각 사진"></button>
-            </div>
-        </div>
-    </section>
-    <script>
-        (function() {
-            const slides = document.querySelectorAll('.hero-bg-slide');
-            const indicators = document.querySelectorAll('.hero-indicator');
-            if (slides.length < 2) return;
-            let currentSlide = 0;
-            function showSlide(index) {
-                slides.forEach((s, i) => s.classList.toggle('active', i === index));
-                indicators.forEach((b, i) => b.classList.toggle('active', i === index));
-                currentSlide = index;
-            }
-            let timer = setInterval(() => {
-                showSlide((currentSlide + 1) % slides.length);
-            }, 5000);
-            indicators.forEach((btn, idx) => {
-                btn.addEventListener('click', () => {
-                    clearInterval(timer);
-                    showSlide(idx);
-                    timer = setInterval(() => {
-                        showSlide((currentSlide + 1) % slides.length);
-                    }, 5000);
-                });
-            });
-        })();
-    </script>
+    <section class="gs-hero" id="garden-first-screen" aria-labelledby="garden-title">
+  <div class="gs-visual" aria-hidden="true"><div class="gs-stage">
+    <div class="gs-photos"><img class="gs-photo is-active" src="hero_bg.jpg" alt="" fetchpriority="high" decoding="async"><img class="gs-photo" src="hero_bg_2.jpg" alt="" loading="lazy" decoding="async"><img class="gs-photo" src="hero_bg_3.jpg" alt="" loading="lazy" decoding="async"><img class="gs-photo" src="hero_bg_4.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="gs-word"><span style="--i:0">E</span><span style="--i:1">L</span><span style="--i:2">I</span><span style="--i:3">F</span></div>
+    <img class="gs-photo gs-building" src="hero_bg.jpg" alt="" decoding="async">
+  </div></div><div class="gs-wash" aria-hidden="true"></div>
+  <div class="gs-layout">
+    <div class="gs-intro"><p class="gs-eyebrow"><span></span> MAGOK · D18-B</p><h1 id="garden-title">엘리프 마곡<br>가든스퀘어</h1>
+    <p class="gs-desc">마곡 지식산업센터, 사무실·사옥 임대 및 분양 안내</p>
+    <div class="gs-actions"><a class="gs-primary" href="#price">공급·가격 안내 <span aria-hidden="true">↗</span></a><a class="gs-secondary" href="#floorplan">층별 도면 보기 <span aria-hidden="true">↗</span></a></div></div>
+    <footer class="gs-rail"><div class="gs-controls" role="group" aria-label="현장 사진 선택"><button type="button" aria-pressed="true" data-index="0"><span aria-hidden="true">01</span> 주간 전경</button><button type="button" aria-pressed="false" data-index="1"><span aria-hidden="true">02</span> 야간 중정</button><button type="button" aria-pressed="false" data-index="2"><span aria-hidden="true">03</span> 선큰 가든</button><button type="button" aria-pressed="false" data-index="3"><span aria-hidden="true">04</span> 스카이브릿지</button></div><a href="#loi" class="gs-loi">입주의향서 안내 <span aria-hidden="true">↓</span></a></footer>
+  </div>
+</section>
+<script id="garden-hero-motion">
+(() => {
+  const hero=document.querySelector('#garden-first-screen'), stage=hero.querySelector('.gs-stage');
+  const allowed=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+  let frame=0;
+  const set=(x,y)=>{stage.style.setProperty('--x',x+'px');stage.style.setProperty('--y',y+'px')};
+  const reset=()=>{cancelAnimationFrame(frame);set(0,0)};
+  hero.addEventListener('pointermove',ev=>{if(!allowed.matches||ev.pointerType!=='mouse')return;const b=hero.getBoundingClientRect();cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>set(-13*((ev.clientX-b.left)/b.width-.5),-10*((ev.clientY-b.top)/b.height-.5)));},{passive:true});
+  hero.addEventListener('pointerleave',reset);allowed.addEventListener('change',reset);
+  const buttons=[...hero.querySelectorAll('[data-index]')], photos=[...hero.querySelectorAll('.gs-photos img')];
+  buttons.forEach((btn,i)=>btn.addEventListener('click',()=>{hero.dataset.photo=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));photos.forEach((p,j)=>p.classList.toggle('is-active',i===j))}));
+  const follow=ev=>{const a=ev.target.closest('a[href^="#"]');if(!a)return;const to=document.getElementById(a.getAttribute('href').slice(1));if(!to)return;ev.preventDefault();ev.stopImmediatePropagation();const header=document.querySelector('.navbar');window.scrollTo({top:Math.max(0,to.getBoundingClientRect().top+window.scrollY-(header?.getBoundingClientRect().height||0)-12),behavior:allowed.matches?'smooth':'instant'});};
+  hero.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',follow));
+})();
+</script>
 
     <section id="promo" class="section promo-section bg-light">
         <div class="container">
